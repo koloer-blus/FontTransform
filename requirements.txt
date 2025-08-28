@@ -1,0 +1,6 @@
+# 字体转换器依赖包
+# 支持Windows、macOS、Linux
+fonttools>=4.40.0
+
+# 可选依赖（用于更好的性能）
+# brotli>=1.0.9  # WOFF2压缩支持
