@@ -4,6 +4,8 @@
 
 ## 🌍 跨平台支持
 
+> **使用前请先解压 `font_converter_env.zip`, 解压到同名文件目录即可**
+
 - **Windows**: 支持Windows 10/11，自动检测Python环境
 - **macOS**: 支持Intel和Apple Silicon芯片，自动安装依赖
 - **Linux**: 支持主流发行版（Ubuntu、CentOS、Fedora等）
